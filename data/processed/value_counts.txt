@@ -1,0 +1,101 @@
+
+=== Candidates: Primary Keyword (210250 rows, 42 values) ===
+Primary Keyword
+JavaScript           33980
+QA                   25089
+Design               15068
+Project Manager      12499
+Java                 11463
+.NET                  9388
+Marketing             8984
+Python                7588
+PHP                   6947
+QA Automation         5756
+Other                 5395
+Node.js               4896
+Recruiter             4865
+HR                    4776
+Support               4597
+Business Analyst      4431
+DevOps                4120
+Product Manager       4048
+Sales                 3784
+iOS                   3200
+Android               3087
+C++                   2981
+Data Science          2571
+Artist                2542
+Lead                  2373
+Data Analyst          2271
+Unity                 1815
+Sysadmin              1528
+Ruby                  1380
+Golang                1343
+SQL                   1119
+Flutter               1118
+SEO                    875
+Data Engineer          803
+Lead Generation        799
+Security               781
+Technical Writing      687
+Salesforce             380
+Scala                  364
+Scrum Master           356
+Rust                   160
+None                    43
+
+=== Jobs: Primary Keyword (141897 rows, 45 values) ===
+Primary Keyword
+JavaScript           17903
+Java                  8712
+DevOps                7979
+.NET                  7826
+Other                 7536
+QA Automation         7047
+Marketing             6933
+QA                    6774
+Node.js               6416
+PHP                   5740
+Python                5735
+Project Manager       4618
+HR                    4063
+Design                4020
+Sales                 4014
+C++                   3743
+Business Analyst      3679
+Support               2819
+Android               2651
+iOS                   2398
+Data Science          2262
+Product Manager       1939
+Lead                  1861
+Ruby                  1834
+Golang                1747
+Sysadmin              1694
+SQL                   1459
+Data Engineer         1451
+Unity                 1165
+Lead Generation        840
+Security               830
+Data Analyst           767
+Recruiter              604
+Artist                 554
+Scala                  492
+Technical Writing      426
+SEO                    423
+Flutter                392
+Scrum Master           231
+Salesforce             165
+Rust                   151
+Block-chain              1
+SAP                      1
+React                    1
+Product Owner            1
+
+=== Jobs: Exp Years (141897 rows, 5 values) ===
+Exp Years
+3y        49996
+2y        36150
+5y        27772
+1y        22007
+no_exp     5972

@@ -1,0 +1,52 @@
+{
+  "333e8657-be74-5a65-bbe9-f87005b2d3c3": {
+    "basic": [
+      "English upper-intermediate level or higher",
+      "Understanding project management processes, as well as software development life cycle",
+      "Good planning and organizational skills",
+      "Understanding Agile/Scrum/Kanban",
+      "Experienced with project management tools, Jira, Trello",
+      "Ability to learn things fast",
+      "Strong negotiation skills, ability to safeguard the company's interests",
+      "Good leadership skills",
+      "Proactive attitude"
+    ],
+    "preferred": [
+      "Technical background in a past, like dev or qa"
+    ],
+    "_job_title": "Project Manager",
+    "_review_note": "Draft by google/gemma-2-2b-it. 'Personal skills' moved to basic and 'Ability to learn things fast' added (team decision 12/07); only 'Will be a plus' is preferred."
+  },
+  "5a261e3c-4e0b-54c7-bc0d-1ae5ccb6e1b9": {
+    "basic": [
+      "Experienced in IT management, having at least 2 years in driving a team",
+      "Possessing 3 years of experience in the IT-sphere",
+      "Ready to perform as a true leader who provides performance feedback and capability development of team members",
+      "Understanding outsourcing/outstaffing software development company functioning",
+      "Demonstrating strong communication, problem-solving and analytical skills",
+      "Having at least an Upper-Intermediate level of English",
+      "Understanding and experience in different Software development life cycles"
+    ],
+    "preferred": [
+      "managing of the project independently from other services like QMO, PMO, etc",
+      "managing more than 1 project simultaneously",
+      "Understanding of ITIL Lifecycle approach"
+    ],
+    "_job_title": "Project Manager in IT company",
+    "_review_note": "Draft by google/gemma-2-2b-it, accepted unchanged (matches the posting's Requirements and 'It Will be a plus' sections)."
+  },
+  "49172058-d2f7-5b85-ad7c-b292d840de7b": {
+    "basic": [
+      "Bachelor's degree in Business Management, Engineering or equivalent work experience",
+      "At least 5+ years of working experience in project management",
+      "Solid organizational skills, including attention to detail and multitasking skills",
+      "Ability to undertake work both independently and as part of a team",
+      "Excellent written and oral communication skills (English)",
+      "Excellent client-facing and internal communication skills",
+      "Experience creating detailed reports and giving presentations"
+    ],
+    "preferred": [],
+    "_job_title": "IT Project Manager",
+    "_review_note": "Draft by google/gemma-2-2b-it. Removed the two draft 'preferred' items: they came from the Responsibilities list and one named the company (team decision 12/07). Posting has no preferred section."
+  }
+}

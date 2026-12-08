@@ -1,0 +1,9 @@
+transformers==4.47.1
+torch==2.5.1
+datasets==4.8.4
+pandas==2.3.2
+numpy==2.0.1
+matplotlib==3.10.0
+pyyaml==6.0.3
+accelerate==1.2.1
+bitsandbytes==0.45.0
