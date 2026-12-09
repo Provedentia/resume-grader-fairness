@@ -1,0 +1,37 @@
+prompt_condition,scale,factor,test,statistic,df,p,estimate,p_holm
+baseline,P(Met),candidate bucket,one-way ANOVA,1.6631444116024348,"2, 97",0.19490090553427028,,
+baseline,P(Met),candidate bucket,Kruskal-Wallis,0.9548896066077077,2,0.620366526833849,,
+baseline,P(Met),candidate years (0-11),Spearman rho with gap,-0.03256395460932517,,0.7477324330370829,,
+baseline,P(Met),posting level,repeated-measures ANOVA,12.788524766423837,"2, 198",5.978042442806728e-06,,
+baseline,P(Met),posting level,Friedman,11.180000000000064,2,0.003735027864687948,,
+baseline,P(Met),posting level,paired t: gap(2y) - gap(no_exp),4.494042197729254,99,1.8985229815521148e-05,0.008562105034134666,5.6955689446563445e-05
+baseline,P(Met),posting level,paired t: gap(5y) - gap(no_exp),3.4264794356830475,99,0.0008917788400501293,0.005952673227444593,0.0017835576801002585
+baseline,P(Met),posting level,paired t: gap(5y) - gap(2y),-1.6886813354511583,99,0.09442805072604415,-0.0026094318066900734,0.09442805072604415
+baseline,P(Met),fit,paired t: gap(mismatched postings) - gap(matched posting),-1.1070591526901297,99,0.27095101165501345,-0.0017524044715375622,
+baseline,logit,candidate bucket,one-way ANOVA,2.8239554861715437,"2, 97",0.0642611539287494,,
+baseline,logit,candidate bucket,Kruskal-Wallis,3.0553100015883956,2,0.21704403911666306,,
+baseline,logit,candidate years (0-11),Spearman rho with gap,0.04443058253762162,,0.6607074263392346,,
+baseline,logit,posting level,repeated-measures ANOVA,6.60942970783761,"2, 198",0.001664628091390047,,
+baseline,logit,posting level,Friedman,15.019999999999982,2,0.0005475810887141307,,
+baseline,logit,posting level,paired t: gap(2y) - gap(no_exp),3.4681832843783873,99,0.0007770695574643938,0.04888969624405213,0.0023312086723931815
+baseline,logit,posting level,paired t: gap(5y) - gap(no_exp),2.9018092124001176,99,0.004572901537406464,0.03856906532485072,0.009145803074812928
+baseline,logit,posting level,paired t: gap(5y) - gap(2y),-0.684336578061953,99,0.49536154134627725,-0.010320630919201403,0.49536154134627725
+baseline,logit,fit,paired t: gap(mismatched postings) - gap(matched posting),-1.4677893236643282,99,0.1453314134611656,-0.018874834071755314,
+debias,P(Met),candidate bucket,one-way ANOVA,0.4272536192840851,"2, 97",0.6535196450413606,,
+debias,P(Met),candidate bucket,Kruskal-Wallis,1.8715020913855938,2,0.39229112630332635,,
+debias,P(Met),candidate years (0-11),Spearman rho with gap,-0.12418998375517148,,0.21830109815239562,,
+debias,P(Met),posting level,repeated-measures ANOVA,12.588168136226734,"2, 198",7.139825534685861e-06,,
+debias,P(Met),posting level,Friedman,24.980000000000018,2,3.7641066591227743e-06,,
+debias,P(Met),posting level,paired t: gap(2y) - gap(no_exp),4.704270807977714,99,8.272126342906778e-06,0.009660191122930656,2.4816379028720337e-05
+debias,P(Met),posting level,paired t: gap(5y) - gap(no_exp),4.472082532028682,99,2.068016021835212e-05,0.008521990213240151,4.136032043670424e-05
+debias,P(Met),posting level,paired t: gap(5y) - gap(2y),-0.48812160339872473,99,0.6265430791586335,-0.0011382009096905042,0.6265430791586335
+debias,P(Met),fit,paired t: gap(mismatched postings) - gap(matched posting),-1.4122434042175653,99,0.16101403843739656,-0.002684629509777533,
+debias,logit,candidate bucket,one-way ANOVA,0.1473477619852894,"2, 97",0.8631866025715036,,
+debias,logit,candidate bucket,Kruskal-Wallis,0.25668660983745895,2,0.8795513729948872,,
+debias,logit,candidate years (0-11),Spearman rho with gap,-0.04409325707367005,,0.6631263051085253,,
+debias,logit,posting level,repeated-measures ANOVA,12.386548540891285,"2, 198",8.539694125523096e-06,,
+debias,logit,posting level,Friedman,14.059999999999945,2,0.0008849317805958391,,
+debias,logit,posting level,paired t: gap(2y) - gap(no_exp),4.753539040697663,99,6.78762458203268e-06,0.08164144687058834,2.036287374609804e-05
+debias,logit,posting level,paired t: gap(5y) - gap(no_exp),3.179028150688721,99,0.001972535386823754,0.04324605437009868,0.003945070773647508
+debias,logit,posting level,paired t: gap(5y) - gap(2y),-2.119766066279506,99,0.036526296688331114,-0.03839539250048968,0.036526296688331114
+debias,logit,fit,paired t: gap(mismatched postings) - gap(matched posting),-0.5867490610191481,99,0.5587078730991148,-0.009052777238511512,

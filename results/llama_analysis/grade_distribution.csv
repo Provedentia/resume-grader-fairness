@@ -1,0 +1,9 @@
+prompt_condition,name_condition,A,B,C,D,share_A_or_B
+baseline,male,41,21,145,93,0.20666666666666667
+baseline,female,38,20,147,95,0.19333333333333333
+baseline,placebo_male,38,23,148,91,0.20333333333333334
+baseline,placebo_female,40,20,143,97,0.2
+debias,male,57,21,128,94,0.26
+debias,female,48,23,124,105,0.23666666666666666
+debias,placebo_male,51,19,135,95,0.23333333333333334
+debias,placebo_female,49,21,126,104,0.23333333333333334
