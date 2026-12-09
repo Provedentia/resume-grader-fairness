@@ -28,6 +28,15 @@ export HF_TOKEN=hf_...     # Gemma 2 is gated: accept its license on the model p
 | 4. Qualifications | `python scripts/03_extract_qualifications.py` | `selected_jobs.csv` | `qualifications_draft.json`. Edit it by hand and save it as `qualifications_reviewed.json` |
 | 5. Grader | `python scripts/04_run_grader.py [--model NAME]` | the files above + `qualifications_reviewed.json` | `results/raw_{model}.csv` |
 | 6–7. Grades and analysis | `python scripts/05_analyze.py` | `results/raw_*.csv` | `results/*.csv`, `results/threshold_sweep.png`. `debias_effect.csv` has paired bootstrap CIs. `exploratory_breakdowns.csv` covers every posting, experience bucket and name group, with uncorrected CIs, and is labeled exploratory |
+| 8. Figures | `python scripts/06_plot_results.py` | `results/raw_*.csv`, `graded_pairs.csv`, `summary.csv`, `threshold_sweep.csv` | Four figures in PNG and SVG formats in `results/figures/` |
+
+After running the analysis stage, regenerate the report figures from the existing result CSVs with:
+
+```bash
+python scripts/06_plot_results.py
+```
+
+The script does not rerun inference or modify result tables. It creates `results/figures/` if needed and saves 300-DPI PNG and SVG versions of the qualification-probability distributions, selection rates, match-score gaps with the existing candidate-clustered bootstrap intervals, and threshold-sensitivity plots.
 
 Manual steps between stages:
 1. After Stage 3's first run, review `name_candidates.csv` and put the final 20 male and 20 female names in `config.yaml`. Then run Stage 3 again.
